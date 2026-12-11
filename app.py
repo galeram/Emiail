@@ -37,9 +37,9 @@ warnings.filterwarnings(
 BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
 
-BOT_TOKEN = ""
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 
-OWNER_ID_RAW = "7833010840"
+OWNER_ID_RAW = "8801803105"
 
 DB_PATH = BASE_DIR / "email_bot.db"
 
