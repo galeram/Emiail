@@ -989,7 +989,7 @@ async def show_panel(update: Update):
 def _subscription_expired_text(user_id: int) -> str:
     row = get_permission(user_id)
     if not row:
-        return "⛔ شما به پنل دسترسی ندارید""
+        return "⛔ شما به پنل دسترسی ندارید"
 
     exp = row["expires_at"] or ""
     try:
